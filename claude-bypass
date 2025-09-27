@@ -1,0 +1,5 @@
+#!/bin/bash
+# Claude Bypass - Sempre força o uso da flag
+# Use com cuidado - não funcionará como root
+
+exec claude --dangerously-skip-permissions "$@"
